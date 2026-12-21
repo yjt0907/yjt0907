@@ -32,12 +32,6 @@
 
 ---
 
-### 🎙️ Featured Project
-
-[**MelFR-FTF**](https://github.com/yjt0907/MelFR-FTF) — A lightweight causal speech enhancement model combining Mel and full-resolution features. The project page includes the architecture and evaluation results.
-
----
-
 ### 📫 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-yjt0907-181717?style=social&logo=github)](https://github.com/yjt0907)
