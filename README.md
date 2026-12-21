@@ -35,4 +35,5 @@
 ### 📫 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-yjt0907-181717?style=social&logo=github)](https://github.com/yjt0907)
-[![Email](https://img.shields.io/badge/Email-jia__tao666@qq.com-EA4335?style=social&logo=gmail)](mailto:jia_tao666@qq.com)
+[![Academic Email](https://img.shields.io/badge/Academic-jiataoyan@hdu.edu.cn-00599C?style=social&logo=gmail)](mailto:jiataoyan@hdu.edu.cn)
+[![Email](https://img.shields.io/badge/Email-jiataoyan2005@163.com-EA4335?style=social&logo=gmail)](mailto:jiataoyan2005@163.com)
